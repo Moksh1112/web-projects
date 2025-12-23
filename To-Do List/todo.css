@@ -1,0 +1,111 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Orbitron', Arial, sans-serif;
+}
+
+/* ===== BODY ===== */
+body {
+  margin: 0;
+  min-height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  background: radial-gradient(circle at top, #0f2027, #000);
+  color: #00fff7;
+}
+
+/* ===== HEADING ===== */
+#main-text {
+  margin: 30px 0;
+  font-size: 50px;
+  letter-spacing: 3px;
+  text-shadow: 0 0 10px #00fff7;
+}
+
+/* ===== INPUTS ===== */
+#inputText,
+#inputDate {
+  width: 250px;
+  padding: 20px;
+  margin: 5px;
+
+  background: transparent;
+  color: #00fff7;
+
+  border: 2px solid #00fff7;
+  border-radius: 4px;
+
+  outline: none;
+}
+
+#inputText::placeholder {
+  color: #00fff7aa;
+}
+
+/* ===== ADD BUTTON ===== */
+button {
+padding: 6px;
+  margin: 5px;
+
+  background: transparent;
+  color: #ff00ff;
+
+  border: 2px solid #ff00ff;
+  border-radius: 4px;
+
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+
+  box-shadow: 0 0 10px #ff00ff;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #ff00ff;
+  color: black;
+  box-shadow: 0 0 20px #ff00ff;
+}
+
+/* ===== TODO CONTAINER ===== */
+.to-do_container {
+  margin-top: 30px;
+  width: 520px;
+}
+
+/* ===== TODO ITEM ===== */
+.to-do_container > div {
+  display: grid;
+  grid-template-columns: 1fr 140px 80px;
+  align-items: center;
+
+  padding: 12px;
+  margin-bottom: 12px;
+
+  background: rgba(0, 0, 0, 0.7);
+  border-left: 4px solid #00fff7;
+  border-radius: 4px;
+
+  box-shadow: 0 0 15px #00fff755;
+}
+
+/* ===== TEXT ===== */
+.to-do_container span {
+  font-size: 14px;
+  text-shadow: 0 0 6px #00fff7;
+}
+
+/* ===== DELETE BUTTON ===== */
+.to-do_container button {
+  border-color: #ff004c;
+  color: #ff004c;
+  box-shadow: 0 0 10px #ff004c;
+}
+
+.to-do_container button:hover {
+  background: #ff004c;
+  color: black;
+  box-shadow: 0 0 20px #ff004c;
+}
